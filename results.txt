@@ -1,0 +1,15 @@
+Independent Python reference results, not an Atlas transcript
+Source rows and distinct film IDs: 1794. Invalid ID patterns and year ranges: 0.
+Outside period: 787. In scope: 1007. Unavailable adjusted domestic gross: 15. Complete: 992.
+Excluded film IDs: tt2005374, tt1422136, tt1701990, tt1216520, tt1024744, tt1068678, tt0448182, tt0489018, tt0942903, tt0882978, tt1038988, tt0756683, tt0496436, tt0416496, tt0490166
+Nonstandard ID lengths retained as unique source labels: ['tt420238', 'tt00293564']
+budget range in 2013 USD: 8632 461435929
+gross range in 2013 USD: 899 825707158
+Question 1: lower bound USD, films, below budget, percent
+0 380 151 39.74
+25000000 428 191 44.63
+100000000 184 91 49.46
+Question 2: first year, films, top count, top gross, total gross, percent
+2004 437 44 12717759361 32113584421 39.6
+2009 555 56 16402995715 41885039797 39.16
+PASS: 992 films, 433 below production budget, combined domestic gross USD 73,998,624,218.
